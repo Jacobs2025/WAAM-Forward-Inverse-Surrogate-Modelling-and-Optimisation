@@ -1,0 +1,5 @@
+material,output,inverse_init_err_pct,optimised_err_pct,gpr_held_out_err_pct,nearest_measured_recipe_err_pct
+316LSi,h_mean_mm,10.59,6.42,10.91,1.95
+316LSi,w_mean_mm,7.89,0.0,6.59,1.47
+ER70S-6,h_mean_mm,5.35,0.08,6.01,1.47
+ER70S-6,h_var_mm2,46.59,1.43,60.93,11.65
