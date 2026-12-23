@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it."
+title: "Code for: forward-inverse surrogate modelling and bounded optimisation for single-bead WAAM"
+authors:
+  - family-names: "Ebika"
+    given-names: "Bathlomew"
+# TODO: add all authors, version, date-released and the DOI after the Zenodo release
