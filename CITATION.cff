@@ -1,7 +1,28 @@
+
 cff-version: 1.2.0
-message: "If you use this code, please cite it."
-title: "Code for: forward-inverse surrogate modelling and bounded optimisation for single-bead WAAM"
+message: "If you use this research software, dataset, or associated framework, please cite it as follows."
+type: software
 authors:
   - family-names: "Ebika"
     given-names: "Bathlomew"
-# TODO: add all authors, version, date-released and the DOI after the Zenodo release
+    affiliation: "Case Western Reserve University"
+  - family-names: "Ekeamadi"
+    given-names: "Jacob"
+    affiliation: "Peatech Institute for Intelligent Systems"
+  - family-names: "Ramasamy"
+    given-names: "Vishnu"
+    affiliation: "Case Western Reserve University"
+  - family-names: "Wang"
+    given-names: "Peng"
+    affiliation: "The Ohio State University"
+  - family-names: "Lewandowski"
+    given-names: "John"
+    affiliation: "Case Western Reserve University"
+  - family-names: "Loparo"
+    given-names: "Kenneth A."
+    affiliation: "Case Western Reserve University"
+title: "Forward-Inverse Surrogate Modelling and Bounded Optimisation for Single-Bead Wire Arc Additive Manufacturing"
+version: 1.0.0
+date-released: 2026-12-23
+url: "https://github.com/Jacobs2025/WAAM-Forward-Inverse-Surrogate-Modelling-and-Optimisation"
+abstract: "A retrospective, condition-disjoint evaluation of forward-inverse surrogate modelling and bounded optimisation for single-bead Wire Arc Additive Manufacturing (WAAM)."
