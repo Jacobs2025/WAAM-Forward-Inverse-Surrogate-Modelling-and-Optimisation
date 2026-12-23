@@ -1,4 +1,4 @@
-# waam-paper3-inverse-optimisation
+# Waam-paper3-inverse-optimisation
 
 Code and results for: forward-inverse surrogate modelling and bounded optimisation for single-bead WAAM.
 
