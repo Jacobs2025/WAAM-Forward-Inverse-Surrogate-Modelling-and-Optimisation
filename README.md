@@ -1,2 +1,15 @@
-# WAAM-Forward-Inverse-Surrogate-Modelling-and-Optimisation
-Geometry-driven process planning for wire arc additive manufacturing (WAAM) is often framed as a forward model, an inverse model and an optimiser that refines the inverse estimate. A common summary of success is the residual between a target and the same surrogate’s own prediction, which says little about the bead that would actually be deposited.
+# waam-paper3-inverse-optimisation
+
+Code and results for: forward-inverse surrogate modelling and bounded optimisation for single-bead WAAM.
+
+The data are in the companion repository **WAAM-Datasets** ([DATASET DOI]). This repository holds only Paper 3's code and outputs.
+
+## Reproduce
+1. Download the WAAM-Datasets release and copy `data/processed_316LSi_tiered.csv` and `data/processed_ER70S6_tiered.csv` into a `data/` folder here.
+2. `pip install -r requirements.txt`
+3. `python code/paper3_framework.py` (run from the repository root)
+
+Outputs are written to `results/`: forward comparison, inverse recovery, optimisation errors and figures (this script takes several minutes).
+
+## Status
+Prepared for release; no DOI yet. Raw Keyence profilometry files and power-source logs are not available. No licence has been chosen: add a LICENSE file before release (data and code may use different licences).
