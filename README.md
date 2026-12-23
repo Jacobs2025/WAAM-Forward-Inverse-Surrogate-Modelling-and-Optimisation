@@ -1,0 +1,2 @@
+# WAAM-Forward-Inverse-Surrogate-Modelling-and-Optimisation
+Geometry-driven process planning for wire arc additive manufacturing (WAAM) is often framed as a forward model, an inverse model and an optimiser that refines the inverse estimate. A common summary of success is the residual between a target and the same surrogate’s own prediction, which says little about the bead that would actually be deposited.
