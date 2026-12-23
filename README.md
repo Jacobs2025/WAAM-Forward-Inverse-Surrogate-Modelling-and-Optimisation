@@ -12,4 +12,6 @@ The data are in the companion repository **WAAM-Datasets** ([DATASET DOI]). This
 Outputs are written to `results/`: forward comparison, inverse recovery, optimisation errors and figures (this script takes several minutes).
 
 ## Status
-Prepared for release; no DOI yet. Raw Keyence profilometry files and power-source logs are not available. No licence has been chosen: add a LICENSE file before release (data and code may use different licences).
+The repository is prepared for public release. Original Keyence profilometry files and power-source logs were not available to the authors and are therefore not included.
+
+Licensing have been established and available for public distribution at http://www.apache.org/licenses/LICENSE-2.0
